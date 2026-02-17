@@ -1,0 +1,111 @@
+.index-footer {
+  position: fixed;
+  width: 100%;
+  max-width: 500px;
+  box-shadow: none;
+  margin: auto;
+  height: 20px;
+  z-index: 99999;
+  bottom: 0;
+  padding: 0;
+}
+
+.bottom-buttons {
+  position: fixed;
+  bottom: 20px;
+  width: 100%;
+  max-width: 500px;
+  margin: auto;
+  display: flex;
+  z-index: 99999;
+}
+
+.bottom-buttons a {
+  display: flex;
+  flex: 1;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+  text-decoration: none;
+  background-color: #1b8cbc;
+  color: #fff;
+  font-size: 1em;
+  font-family: "Zen Kaku Gothic New", sans-serif;
+  font-weight: 600;
+  padding: 16px;
+}
+
+.bottom-buttons span {
+  display: flex;
+  height: 100%;
+  width: 4px;
+  background-color: #fff;
+}
+
+/* ここまでbottom-buttons */
+
+
+.top-img-wapper {
+  width: 100%;
+  max-width: 500px;
+  margin: 50px 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.top-img {
+  width: 60%;
+}
+
+.about {
+  width: 100%;
+  max-width: 500px;
+  margin: 200px 0 260px;
+  position: relative;
+  z-index: 20;
+}
+
+.about h1 {
+  margin: 0;
+  position: absolute;
+  top: 20px;
+  left: 40px;
+  z-index: 10;
+  font-size: 2em;
+  color: #1b8cbc;
+  font-weight: bolder;
+  letter-spacing: 0.2em;
+  text-shadow: 4px 3px 0 #fff, 10px 8px 0 #F5A100;
+  font-family: "Zen Kaku Gothic New", sans-serif;
+
+}
+
+.about-top {
+  width: 100%;
+  height: 150px;
+  margin: 100px 0 -10px;
+  clip-path: polygon(0 0, 0 100%, 100% 100%, 100% 80%);
+  background-color: #fff5ee;
+}
+
+.about-bottom {
+  width: 100%;
+  height: 150px;
+  margin: -10px 0 50px;
+  clip-path: polygon(0 20%, 100% 100%, 100% 0, 0 0);
+  background-color: #fff5ee;
+}
+
+.about-main {
+  width: 100%;
+  background-color: #fff5ee;
+  padding: 8px 32px 24px;
+  font-size: 1em;
+}
+
+.about-main p {
+  margin-top: 16px;
+  padding: 20px 20px 20px 40px;
+  border-left: 8px solid #F5A100;
+}

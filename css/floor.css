@@ -1,0 +1,244 @@
+@charset "utf-8";
+@import url(common.css);
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* 階層ボタン */
+.floor {
+  margin: 30px 40px 50px;
+  display: flex;
+  justify-content: space-between;
+  margin: 8px;
+
+}
+
+.floor a {
+  padding: 15px;
+  text-decoration: none;
+  width: 45%;
+  text-align: center;
+  align-content: center;
+  font-size: 1em;
+  background-color: #e9e8e8;
+  color: #727272;
+  border-radius: 120px;
+  box-shadow: 5px 5px 5px #bbb;
+  font-family: "Zen Kaku Gothic New", sans-serif;
+  font-weight: bold;
+}
+
+/* 階層ボタンここまで */
+/* マップ画像 */
+.map {
+  position: relative;
+  padding: 5px 0;
+}
+
+.map-top {
+  width: 100%;
+  max-width: 500px;
+  height: 150px;
+  margin: 100px 0 -10px;
+  clip-path: polygon(0 80%, 0 100%, 100% 100%, 100% 0);
+  background-color: #fff5ee;
+}
+
+.map-name {
+  position: absolute;
+  top: 40px;
+  right: 0;
+  z-index: 10;
+  font-size: 5em;
+  color: #1b8cbc;
+  font-weight: bolder;
+  letter-spacing: 0.2em;
+  text-shadow: 4px 3px 0 #fff, 12px 10px 0 #F5A100;
+  font-family: "Zen Kaku Gothic New", sans-serif;
+  font-weight: 1000;
+}
+
+.map-bottom {
+  position: absolute;
+  width: 100%;
+  max-width: 500px;
+  height: 200px;
+  margin: -10px 0 0;
+  background-color: #fff5ee;
+}
+
+.map-sec {
+  width: 100%;
+  margin: auto;
+  background-color: #fff5ee;
+}
+
+.map-wrap {
+  width: 80%;
+  max-width: 500px;
+  aspect-ratio: 1/1;
+  margin: auto;
+  border-radius: 5px;
+}
+
+.map-wrap img {
+  width: 100%;
+  height: 100%;
+}
+
+/* マップ画像ここまで */
+/* テーマリスト */
+
+.list-top {
+  position: relative;
+  width: 100%;
+  max-width: 500px;
+  height: 150px;
+  margin: 50px 0 -10px;
+  clip-path: polygon(0 0, 0 100%, 100% 100%, 100% 80%);
+  background-color: #E1EDF6;
+  z-index: 10;
+}
+
+.list-bottom {
+  width: 100%;
+  max-width: 500px;
+  height: 150px;
+  margin: -10px 0 50px;
+  clip-path: polygon(0 20%, 100% 100%, 100% 0, 0 0);
+  background-color: #E1EDF6;
+}
+
+.theme-list {
+  width: 100%;
+  max-width: 500px;
+  margin: auto;
+  padding: 25px;
+  background-color: #E1EDF6;
+  border-radius: 10px;
+  scroll-behavior: smooth;
+}
+
+.list {
+  position: relative;
+  padding: 5px 0;
+  z-index: 20;
+}
+
+.list-name {
+  position: absolute;
+  top: -30px;
+  z-index: 20;
+  font-size: 5em;
+  color: #F5A100;
+  font-weight: 1000;
+  letter-spacing: 0.2em;
+  text-shadow: 4px 3px 0 #fff, 12px 10px 0 #1b8cbc;
+  font-family: "Zen Kaku Gothic New", sans-serif;
+}
+
+.theme-list a {
+  text-decoration: none;
+}
+
+.theme-list li {
+  display: flex;
+  margin: 10px;
+  padding: 10px 10px 10px 20px;
+  height: 4em;
+  background-color: #1b8cbc;
+  font-size: 0.7em;
+  color: #fff;
+  border-radius: 15px;
+  align-items: center;
+  font-weight: 700;
+}
+
+.place {
+  white-space: nowrap;
+}
+
+.theme {
+  margin-left: 25px;
+}
+
+/* テーマリストここまで */
+/* テーマごとの説明 */
+.theme-detailes {
+  width: auto;
+  margin: 30px 25px;
+  padding: 20px 5px;
+  background-color: #eef7f8;
+  border-radius: 15px;
+  transition: all 0.4s ease;
+  transform: scale(0.85);
+  filter: brightness(0.7);
+  transform-origin: center;
+  border: 6px solid #005F94;
+}
+
+.theme-detailes.active {
+  transform: scale(1);
+  filter: brightness(1);
+  z-index: 2;
+}
+
+.section {
+  height: 100%;
+  width: 100%;
+}
+
+.theme-detailes h2 {
+  margin-bottom: 30px;
+  font-size: 18px;
+  text-align: center;
+  color: #00507a;
+}
+
+.picture {
+  width: 60%;
+  aspect-ratio: 1/1;
+  margin: 0 auto 0;
+}
+
+.picture img {
+  height: 100%;
+  display: block;
+  border-radius: 10px;
+}
+
+.class-wapper {
+  background-color: #F5A100;
+  color: #fff;
+  border-radius: 25px;
+  width: 40%;
+  margin: 30px auto;
+}
+
+.class-number {
+  text-align: center;
+  font-size: 16px;
+  margin: 20px 0;
+}
+
+.text {
+  font-size: 16px;
+  padding: 10px 20px 20px;
+}
+
+@media (min-width:500px) {
+
+  /* 階層ボタン */
+
+  .theme-list li {
+    margin: 20px;
+    padding: 10px 20px 10px 40px;
+    height: 4em;
+    font-size: 0.8em;
+  }
+
+  .theme-detailes h2 {
+    font-size: 25px;
+  }
+}
